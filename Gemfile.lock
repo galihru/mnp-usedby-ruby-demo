@@ -1,0 +1,13 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    mnp_plasmon (0.1.0)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  mnp_plasmon (>= 0.1.0)
+
+BUNDLED WITH
+   2.5.22
